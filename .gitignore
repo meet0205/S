@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.local
+
+# Databases / caches
+*.db
+*.sqlite
+*.sqlite3
+data/
+.cache/
+sec_cache/
+
+# Node / Next.js (frontend, added later)
+node_modules/
+.next/
+out/
+dist/
+build/
+
+# Claude Code local settings (machine-specific)
+.claude/settings.local.json
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+Thumbs.db
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
